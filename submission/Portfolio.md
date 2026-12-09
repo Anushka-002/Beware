@@ -14,20 +14,4 @@
   - `[Project 2 Name & URL]`
   - `[Project 3 Name & URL]`
 
----
 
-## 2. Social Engagement Task Checklist
-Visit and follow Frugal Testing and BuildNexTech on the official channels below, engage authentically, and **attach genuine screenshots** inside your final submission document:
-
-### LinkedIn
-1. Frugal Testing: https://www.linkedin.com/company/frugaltesting/ — `[ ] Followed & Engaged | [Insert Screenshot]`
-2. Rupesh Garg: https://www.linkedin.com/in/rupeshgarg/ — `[ ] Followed & Engaged | [Insert Screenshot]`
-3. Bharti Garg: https://www.linkedin.com/in/bharti81/ — `[ ] Followed & Engaged | [Insert Screenshot]`
-4. LinkedIn (BNXT): https://www.linkedin.com/company/buildnextech/ — `[ ] Followed & Engaged | [Insert Screenshot]`
-5. LinkedIn Newsletter: https://www.linkedin.com/newsletters/7142392448583876608/ — `[ ] Subscribed & Engaged | [Insert Screenshot]`
-
-### Other Official Channels
-- **Facebook:** https://www.facebook.com/FrugalTest — `[ ] Followed & Engaged | [Insert Screenshot]`
-- **Instagram:** https://instagram.com/frugaltesting — `[ ] Followed & Engaged | [Insert Screenshot]`
-- **YouTube:** https://www.youtube.com/channel/UCjikgYGfeqU4ZPKQNm1V5tg/featured — `[ ] Subscribed & Engaged | [Insert Screenshot]`
-- **Websites:** https://frugaltesting.com/ & https://buildnextech.com/ — `[ ] Visited`
