@@ -1,0 +1,51 @@
+{
+  "suite": "Backend_Pytest_Suite",
+  "status": "PASS",
+  "timestamp": "2026-12-09T13:41:26.660031+00:00",
+  "duration_ms": 758.84,
+  "total": 8,
+  "passed": 8,
+  "failed": 0,
+  "cases": [
+    {
+      "nodeid": "tests/test_ai_fallback.py::test_ai_fallback_when_unconfigured",
+      "outcome": "PASSED",
+      "duration_ms": 49.14
+    },
+    {
+      "nodeid": "tests/test_risk.py::test_high_risk_transaction_flagged_and_analyst_reviewed",
+      "outcome": "PASSED",
+      "duration_ms": 123.9
+    },
+    {
+      "nodeid": "tests/test_security.py::test_hmac_put_and_replay_rejection",
+      "outcome": "PASSED",
+      "duration_ms": 85.28
+    },
+    {
+      "nodeid": "tests/test_security.py::test_invalid_hmac_and_cannot_override_via_analyst_review",
+      "outcome": "PASSED",
+      "duration_ms": 38.94
+    },
+    {
+      "nodeid": "tests/test_transactions.py::test_health_and_accounts",
+      "outcome": "PASSED",
+      "duration_ms": 23.83
+    },
+    {
+      "nodeid": "tests/test_transactions.py::test_atomic_transfer_and_fund_conservation",
+      "outcome": "PASSED",
+      "duration_ms": 78.71
+    },
+    {
+      "nodeid": "tests/test_transactions.py::test_reject_corrupted_monetary_inputs",
+      "outcome": "PASSED",
+      "duration_ms": 42.57
+    },
+    {
+      "nodeid": "tests/test_transactions.py::test_insufficient_funds_does_not_mutate_balances",
+      "outcome": "PASSED",
+      "duration_ms": 40.79
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+# Known Limitations & Honest Technical Boundaries
+
+1. **Synthetic Data Only:** All five accounts (`ACC-1001`..`ACC-1005`), balances, devices, and locations are synthetic sandbox fixtures; no real payment rails or banking APIs are connected.
+2. **Heuristic Risk Scoring:** The deterministic risk engine (`backend/app/services/risk_engine.py`) uses illustrative demonstration rules and weights—it is not a statistically trained or production fraud ML model.
+3. **Closed Shadow DOM Boundary (Q3):** Standard in-page JavaScript cannot pierce a genuine `attachShadow({ mode: 'closed' })` root (`element.shadowRoot === null`). Inspecting flattened nodes requires browser DevTools/CDP (`Accessibility.getFullAXTree` in Chromium) or OS accessibility APIs (Windows UIA / macOS AXAPI / Linux AT-SPI2). Firefox `nsIAccessible` is a distinct Gecko XPCOM interface not exposed in Chromium.
+4. **Hugging Face Hosted Inference:** Live AI explanations require a valid `HF_TOKEN` and a model/provider supporting serverless chat completion (`HF_MODEL_ID`, `HF_PROVIDER`). When unconfigured, rate-limited, or offline, FraudWatch explicitly switches to its deterministic `rule_based_fallback` mode.
+5. **Q1 Timing Sensitivity on Loaded Machines:** The 30–100ms chained interaction window (`Hover → Drag 15px → Click`) depends on host CPU scheduling; Playwright runs against local loopback with `steps=3` to stay cleanly inside the required window.

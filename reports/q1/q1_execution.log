@@ -1,0 +1,13 @@
+[2026-12-09T13:42:50.321505+00:00] Verified Fibonacci delay schedule (ms): [1000, 1000, 2000, 3000, 5000, 8000, 8000]
+[2026-12-09T13:42:55.834374+00:00] Detected GRAY loading target via getImageData(): viewport=(535.5, 402.0), area=676px
+[2026-12-09T13:42:57.631376+00:00] Detected GRAY->ACTIVE transition at (633.5, 402.0) after 1119.2ms
+[2026-12-09T13:42:57.724293+00:00] Timed chain Hover->Drag(15px)->Click completed in 72.07ms | UI readout: Last Canvas inspection: Q1-TARGET | Horizontal offset ΔX = 15px
+Ledger balances remain authoritative
+[2026-12-09T13:42:57.724493+00:00] Controlled coordinate drift tripped Circuit Breaker -> OPEN
+[2026-12-09T13:42:57.771767+00:00] Circuit Breaker recovered to CLOSED: [{'from_state': 'CLOSED', 'to_state': 'OPEN', 'reason': 'Coordinate drift exceeded threshold (dx=37.0px, dy=0.0px)', 'timestamp_ms': 925498670.083, 'grid_offset_x': 37.0, 'grid_offset_y': 0.0}, {'from_state': 'OPEN', 'to_state': 'HALF_OPEN', 'reason': 'Recovery probe attempt 1 at updated grid offset (16.0, 0.0)', 'timestamp_ms': 925498706.006, 'grid_offset_x': 16.0, 'grid_offset_y': 0.0}, {'from_state': 'HALF_OPEN', 'to_state': 'CLOSED', 'reason': 'Recovery probe succeeded; resuming normal execution.', 'timestamp_ms': 925498717.198, 'grid_offset_x': 16.0, 'grid_offset_y': 0.0}]
+[2026-12-09T13:42:57.832138+00:00] Frontend error boundary blocked corrupted WS state: Frontend Schema Boundary Blocked Malformed State (CORRUPTED_STATE_REJECTED)
+
+Corrupted mathematical state rejected at frontend boundary (amount_minor="1e+7", balance_minor=199.995). Last valid state preserved.
+
+Dismiss
+[2026-12-09T13:43:07.712236+00:00] Recorded 16 intercepted WebSocket frames.

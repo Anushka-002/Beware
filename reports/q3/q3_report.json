@@ -1,0 +1,45 @@
+{
+  "suite": "Q3_Shadow_DOM",
+  "status": "PASS",
+  "timestamp": "2026-12-09T13:41:33.895660+00:00",
+  "class_regeneration_verified": true,
+  "load1_class": "obfuscated_v4_ejo3j6",
+  "load2_class": "obfuscated_v4_wj6xii",
+  "closed_shadow_root_inaccessible_via_dom_js": true,
+  "cdp_ax_tree_node_count": 22,
+  "ax_roles_summary": {
+    "RootWebArea": 1,
+    "none": 1,
+    "generic": 2,
+    "main": 1,
+    "heading": 1,
+    "paragraph": 1,
+    "region": 1,
+    "StaticText": 5,
+    "code": 1,
+    "group": 1,
+    "InlineTextBox": 5,
+    "button": 1,
+    "status": 1
+  },
+  "ax_button_nodes_found": [
+    {
+      "nodeId": "7",
+      "properties": {
+        "invalid": "false",
+        "focusable": true,
+        "pressed": "false",
+        "describedby": "live_1tuy"
+      }
+    }
+  ],
+  "ax_live_regions_found": [
+    {
+      "nodeId": "8",
+      "role": "status",
+      "live": "polite"
+    }
+  ],
+  "role_state_locator_match_count": 0,
+  "platform_note": "Verified using Chromium CDP Accessibility.getFullAXTree; Firefox nsIAccessible is a separate XPCOM interface not present in Chromium."
+}

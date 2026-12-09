@@ -1,0 +1,62 @@
+{
+  "suite": "Q2_API_Security",
+  "status": "PASS",
+  "started_at": "2026-12-09T13:41:38.727859+00:00",
+  "completed_at": "2026-12-09T13:41:39.056908+00:00",
+  "duration_ms": 329.02,
+  "replay_test": {
+    "transaction_id": "TXN-AE769CEAF1",
+    "replay_dispatch_delay_ms": 0.079,
+    "within_150ms_window": true,
+    "initial_put_status": 200,
+    "replay_put_status": 409,
+    "replay_response_body": {
+      "detail": {
+        "code": "REPLAY_DETECTED",
+        "message": "Duplicate replay attempt blocked: challenge nonce has already been consumed.",
+        "transaction_id": "TXN-AE769CEAF1",
+        "customer_message": "Request rejected (REPLAY_DETECTED). Your account was not charged again. Reference: TXN-AE769CEAF1."
+      }
+    },
+    "redacted_put_headers": {
+      "Content-Type": "application/json",
+      "X-Transaction-Id": "TXN-AE769CEAF1",
+      "X-Challenge-Nonce": "tO2d62YbwJ...<REDACTED>(32 chars)",
+      "X-Timestamp-Us": "1796823698823175",
+      "X-Salt-Sequence": "21479a10fd...<REDACTED>(32 chars)",
+      "X-Frugal-Mac": "c861b7a8ec...<REDACTED>(128 chars)"
+    }
+  },
+  "additional_security_checks": {
+    "invalid_hmac_status": 401,
+    "modified_body_status": 401,
+    "concurrent_duplicate_statuses": [
+      200,
+      409
+    ]
+  },
+  "ledger_evidence": {
+    "balances_before_minor": {
+      "ACC-1001": 2455000,
+      "ACC-1002": 1895000,
+      "ACC-1003": 4200000,
+      "ACC-1004": 1200000,
+      "ACC-1005": 5000000
+    },
+    "balances_after_replay_minor": {
+      "ACC-1001": 2430000,
+      "ACC-1002": 1920000,
+      "ACC-1003": 4200000,
+      "ACC-1004": 1200000,
+      "ACC-1005": 5000000
+    },
+    "balances_final_minor": {
+      "ACC-1001": 2418000,
+      "ACC-1002": 1932000,
+      "ACC-1003": 4200000,
+      "ACC-1004": 1200000,
+      "ACC-1005": 5000000
+    },
+    "funds_conserved": true
+  }
+}
