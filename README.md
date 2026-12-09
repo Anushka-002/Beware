@@ -1,4 +1,4 @@
-# FraudWatch — Financial Transaction Integrity Testing Lab
+# Beware — Financial Transaction Integrity Testing Lab
 
 **Detect. Validate. Protect. Recover.**
 
@@ -23,9 +23,4 @@ Interactive financial transaction simulation and reliability engineering lab bui
 - **Frontend:** http://127.0.0.1:5173
 - **Backend API Docs:** http://127.0.0.1:8000/docs
 
-## Assignment Deliverables
-- **Q1 (15 pts):** `assignment/Q1_Canvas_Automation/` (`network_interceptor.py`, `pixel_engine.js`, `circuit_breaker.py`, `test_canvas.py`)
-- **Q2 (4 pts):** `assignment/Q2_API_Security/` (`signing_client.py`, `test_replay.py`)
-- **Q3 (1 pt):** `assignment/Q3_Shadow_DOM/` (`shadow_demo.html`, `shadow_components.js`, `accessibility_strategy.md`, `system_prompt.md`, `test_shadow_accessibility.py`)
-- **Written Submission Templates:** `submission/` (`Section_0_Disclosures.md`, `Section_B_Answers.md`, `Behavioral_Assessment.md`, `Technical_Article.md`, `Portfolio.md`, `Video_CV_Script.md`, `Recording_Guide.md`, `Final_Submission_Template.md`)
-- **Traceability Matrix:** `docs/requirements_traceability.md`
+
