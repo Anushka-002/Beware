@@ -449,7 +449,7 @@ export const PipelineCanvas: React.FC<PipelineCanvasProps> = ({
       <canvas
         ref={canvasRef}
         data-testid="pipeline-canvas"
-        aria-label="FraudWatch real-time HTML5 Canvas transaction pipeline"
+        aria-label="Beware real-time HTML5 Canvas transaction pipeline"
         className="block w-full cursor-crosshair select-none touch-none"
         onPointerDown={handlePointerDown}
         onPointerMove={handlePointerMove}

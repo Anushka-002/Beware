@@ -53,7 +53,7 @@ app.include_router(lab.router)
 def health_check():
     return {
         "status": "ok",
-        "service": "FraudWatch Backend",
+        "service": "Beware Backend",
         "active_ws_clients": ws_manager.active_count,
     }
 

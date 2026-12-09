@@ -10,7 +10,7 @@
   - GitHub: `[https://github.com/your-username]`
   - LeetCode / HackerRank: `[https://leetcode.com/your-username]`
 - **Outstanding System Projects:**
-  - **FraudWatch — Financial Transaction Integrity Testing Lab:** https://github.com/Anushka-002/Beware
+  - **Beware (FraudWatch — Financial Transaction Integrity Testing Lab):** https://github.com/Anushka-002/Beware
   - `[Project 2 Name & URL]`
   - `[Project 3 Name & URL]`
 

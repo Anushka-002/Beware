@@ -13,7 +13,7 @@ class Settings(BaseSettings):
         extra="ignore",
     )
 
-    APP_NAME: str = "FraudWatch — Financial Transaction Integrity Testing Lab"
+    APP_NAME: str = "Beware — Financial Transaction Integrity Testing Lab"
     HMAC_SECRET_KEY: str = "fraudwatch-local-sandbox-hmac-secret-change-me"
     SANDBOX_ADMIN_KEY: str = "fraudwatch-lab-admin-key"
     NONCE_TTL_SECONDS: int = 60

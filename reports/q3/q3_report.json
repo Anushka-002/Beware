@@ -1,10 +1,10 @@
 {
   "suite": "Q3_Shadow_DOM",
   "status": "PASS",
-  "timestamp": "2026-12-09T13:41:33.895660+00:00",
+  "timestamp": "2026-12-09T14:00:09.505826+00:00",
   "class_regeneration_verified": true,
-  "load1_class": "obfuscated_v4_ejo3j6",
-  "load2_class": "obfuscated_v4_wj6xii",
+  "load1_class": "obfuscated_v4_0mv5wi",
+  "load2_class": "obfuscated_v4_hnobuv",
   "closed_shadow_root_inaccessible_via_dom_js": true,
   "cdp_ax_tree_node_count": 22,
   "ax_roles_summary": {
@@ -24,18 +24,18 @@
   },
   "ax_button_nodes_found": [
     {
-      "nodeId": "7",
+      "nodeId": "8",
       "properties": {
         "invalid": "false",
         "focusable": true,
         "pressed": "false",
-        "describedby": "live_1tuy"
+        "describedby": "live_p7fi"
       }
     }
   ],
   "ax_live_regions_found": [
     {
-      "nodeId": "8",
+      "nodeId": "9",
       "role": "status",
       "live": "polite"
     }

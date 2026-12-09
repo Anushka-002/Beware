@@ -62,7 +62,7 @@ export const TopNav: React.FC<TopNavProps> = ({
             </div>
             <div>
               <div className="flex items-center gap-2">
-                <span className="text-base font-bold tracking-tight text-white">FraudWatch</span>
+                <span className="text-base font-bold tracking-tight text-white">Beware</span>
                 <span className="rounded bg-slate-800 px-1.5 py-0.5 text-[10px] font-mono text-sky-300 border border-slate-700">
                   SANDBOX LAB
                 </span>
@@ -223,7 +223,7 @@ export const TopNav: React.FC<TopNavProps> = ({
         <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/70 p-4">
           <div className="max-w-2xl rounded-xl border border-slate-700 bg-slate-900 p-6 text-slate-200 shadow-2xl">
             <div className="mb-4 flex items-center justify-between border-b border-slate-800 pb-3">
-              <h2 className="text-lg font-bold text-white">FraudWatch — Demo & Architecture Guide</h2>
+              <h2 className="text-lg font-bold text-white">Beware — Demo & Architecture Guide</h2>
               <button type="button" onClick={() => setShowHelp(false)} className="text-slate-400 hover:text-white">
                 <X className="h-5 w-5" />
               </button>

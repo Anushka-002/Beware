@@ -1,12 +1,12 @@
 {
   "suite": "Q2_API_Security",
   "status": "PASS",
-  "started_at": "2026-12-09T13:41:38.727859+00:00",
-  "completed_at": "2026-12-09T13:41:39.056908+00:00",
-  "duration_ms": 329.02,
+  "started_at": "2026-12-09T14:00:14.224015+00:00",
+  "completed_at": "2026-12-09T14:00:14.547144+00:00",
+  "duration_ms": 323.09,
   "replay_test": {
-    "transaction_id": "TXN-AE769CEAF1",
-    "replay_dispatch_delay_ms": 0.079,
+    "transaction_id": "TXN-3F5AE5E7A2",
+    "replay_dispatch_delay_ms": 0.091,
     "within_150ms_window": true,
     "initial_put_status": 200,
     "replay_put_status": 409,
@@ -14,17 +14,17 @@
       "detail": {
         "code": "REPLAY_DETECTED",
         "message": "Duplicate replay attempt blocked: challenge nonce has already been consumed.",
-        "transaction_id": "TXN-AE769CEAF1",
-        "customer_message": "Request rejected (REPLAY_DETECTED). Your account was not charged again. Reference: TXN-AE769CEAF1."
+        "transaction_id": "TXN-3F5AE5E7A2",
+        "customer_message": "Request rejected (REPLAY_DETECTED). Your account was not charged again. Reference: TXN-3F5AE5E7A2."
       }
     },
     "redacted_put_headers": {
       "Content-Type": "application/json",
-      "X-Transaction-Id": "TXN-AE769CEAF1",
-      "X-Challenge-Nonce": "tO2d62YbwJ...<REDACTED>(32 chars)",
-      "X-Timestamp-Us": "1796823698823175",
-      "X-Salt-Sequence": "21479a10fd...<REDACTED>(32 chars)",
-      "X-Frugal-Mac": "c861b7a8ec...<REDACTED>(128 chars)"
+      "X-Transaction-Id": "TXN-3F5AE5E7A2",
+      "X-Challenge-Nonce": "l4jloU8NFY...<REDACTED>(32 chars)",
+      "X-Timestamp-Us": "1796824814323598",
+      "X-Salt-Sequence": "cd63fada63...<REDACTED>(32 chars)",
+      "X-Frugal-Mac": "2090b97527...<REDACTED>(128 chars)"
     }
   },
   "additional_security_checks": {

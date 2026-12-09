@@ -1,8 +1,8 @@
-[2026-12-09T13:41:38.787101+00:00] Initial balances (minor USD): {'ACC-1001': 2455000, 'ACC-1002': 1895000, 'ACC-1003': 4200000, 'ACC-1004': 1200000, 'ACC-1005': 5000000}
-[2026-12-09T13:41:38.823132+00:00] POST /api/transactions -> 201 | tx_id=TXN-AE769CEAF1
-[2026-12-09T13:41:38.880073+00:00] Initial PUT authorize -> 200 | status=COMMITTED
-[2026-12-09T13:41:38.896069+00:00] Replay PUT dispatched after 0.079ms -> HTTP 409
-[2026-12-09T13:41:38.902663+00:00] Verified original transfer applied exactly once; replay caused zero balance mutation.
-[2026-12-09T13:41:38.934355+00:00] Invalid HMAC signature rejected -> HTTP 401
-[2026-12-09T13:41:38.971424+00:00] Modified payload after signing rejected -> HTTP 401
-[2026-12-09T13:41:39.049300+00:00] Concurrent duplicate PUT race handled atomically -> statuses=[200, 409]
+[2026-12-09T14:00:14.288655+00:00] Initial balances (minor USD): {'ACC-1001': 2455000, 'ACC-1002': 1895000, 'ACC-1003': 4200000, 'ACC-1004': 1200000, 'ACC-1005': 5000000}
+[2026-12-09T14:00:14.323549+00:00] POST /api/transactions -> 201 | tx_id=TXN-3F5AE5E7A2
+[2026-12-09T14:00:14.378956+00:00] Initial PUT authorize -> 200 | status=COMMITTED
+[2026-12-09T14:00:14.393220+00:00] Replay PUT dispatched after 0.091ms -> HTTP 409
+[2026-12-09T14:00:14.399089+00:00] Verified original transfer applied exactly once; replay caused zero balance mutation.
+[2026-12-09T14:00:14.427152+00:00] Invalid HMAC signature rejected -> HTTP 401
+[2026-12-09T14:00:14.461460+00:00] Modified payload after signing rejected -> HTTP 401
+[2026-12-09T14:00:14.541110+00:00] Concurrent duplicate PUT race handled atomically -> statuses=[200, 409]
